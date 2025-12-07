@@ -1,0 +1,151 @@
+
+NEWS_SOURCES = {
+    "ai": [
+        {
+            "name": "OpenAI Blog",
+            "url": "https://openai.com/blog/rss.xml",
+            "type": "rss",
+            "company": "OpenAI",
+        },
+        {
+            "name": "Google AI Blog",
+            "url": "https://blog.google/technology/ai/rss/",
+            "type": "rss",
+            "company": "Google",
+        },
+        {
+            "name": "Hugging Face Blog",
+            "url": "https://huggingface.co/blog/feed.xml",
+            "type": "rss",
+            "company": "Hugging Face",
+        },
+        {
+            "name": "Meta AI Blog",
+            "url": "https://ai.meta.com/blog/rss/",
+            "type": "rss",
+            "company": "Meta",
+        },
+        {
+            "name": "Anthropic News",
+            "url": "https://www.anthropic.com/news",
+            "type": "web",
+            "company": "Anthropic",
+        },
+        {
+            "name": "Mistral AI Blog",
+            "url": "https://mistral.ai/news/rss",
+            "type": "rss",
+            "company": "Mistral AI",
+        },
+        {
+            "name": "xAI Blog",
+            "url": "https://x.ai/news/rss",
+            "type": "rss",
+            "company": "xAI",
+        },
+        {
+            "name": "DeepMind Blog",
+            "url": "https://deepmind.google/blog/rss.xml",
+            "type": "rss",
+            "company": "DeepMind",
+        },
+        {
+            "name": "Cohere Blog",
+            "url": "https://cohere.com/blog/rss.xml",
+            "type": "rss",
+            "company": "Cohere",
+        },
+        {
+            "name": "Stability AI Blog",
+            "url": "https://stability.ai/news/rss",
+            "type": "rss",
+            "company": "Stability AI",
+        },
+        {
+            "name": "LangChain Blog",
+            "url": "https://blog.langchain.dev/rss/",
+            "type": "rss",
+            "company": "LangChain",
+        },
+    ],
+    "devtools": [
+        {
+            "name": "Vercel Blog",
+            "url": "https://vercel.com/blog/rss",
+            "type": "rss",
+            "company": "Vercel",
+        },
+        {
+            "name": "Supabase Blog",
+            "url": "https://supabase.com/blog/rss.xml",
+            "type": "rss",
+            "company": "Supabase",
+        },
+        {
+            "name": "GitHub Blog",
+            "url": "https://github.blog/feed/",
+            "type": "rss",
+            "company": "GitHub",
+        },
+        {
+            "name": "Railway Blog",
+            "url": "https://blog.railway.app/rss.xml",
+            "type": "rss",
+            "company": "Railway",
+        },
+        {
+            "name": "Render Blog",
+            "url": "https://render.com/blog/rss.xml",
+            "type": "rss",
+            "company": "Render",
+        },
+        {
+            "name": "Fly.io Blog",
+            "url": "https://fly.io/blog/feed.xml",
+            "type": "rss",
+            "company": "Fly.io",
+        },
+        {
+            "name": "Dev.to",
+            "url": "https://dev.to/feed",
+            "type": "rss",
+            "company": "Dev.to",
+        },
+        {
+            "name": "HashiCorp Blog",
+            "url": "https://www.hashicorp.com/blog/feed.xml",
+            "type": "rss",
+            "company": "HashiCorp",
+        },
+        {
+            "name": "Netlify Blog",
+            "url": "https://www.netlify.com/blog/index.xml",
+            "type": "rss",
+            "company": "Netlify",
+        },
+        {
+            "name": "Docker Blog",
+            "url": "https://www.docker.com/blog/feed/",
+            "type": "rss",
+            "company": "Docker",
+        },
+        {
+            "name": "Cloudflare Blog",
+            "url": "https://blog.cloudflare.com/rss/",
+            "type": "rss",
+            "company": "Cloudflare",
+        },
+        {
+            "name": "DigitalOcean Blog",
+            "url": "https://www.digitalocean.com/blog/rss.xml",
+            "type": "rss",
+            "company": "DigitalOcean",
+        },
+        {
+            "name": "Stripe Blog",
+            "url": "https://stripe.com/blog/feed.rss",
+            "type": "rss",
+            "company": "Stripe",
+        },
+    ],
+}
